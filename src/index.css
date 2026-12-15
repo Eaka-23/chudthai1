@@ -1,0 +1,58 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: 'Noto Serif Thai', serif;
+    --font-sans: 'Noto Sans Thai', system-ui, -apple-system, sans-serif;
+    --font-mono: 'JetBrains Mono', monospace;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    overflow-x: hidden;
+    overscroll-behavior: none;
+  }
+
+  h1, h2, .font-display {
+    font-family: var(--font-display);
+  }
+
+  .font-mono-num {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Custom sleek thin scrollbar for wardrobe drawers */
+.wardrobe-scroll::-webkit-scrollbar {
+  width: 4px;
+  height: 4px;
+}
+
+.wardrobe-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.wardrobe-scroll::-webkit-scrollbar-thumb {
+  background: rgba(180, 138, 62, 0.35);
+  border-radius: 9999px;
+}
+
+@keyframes floatSlow {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-4px);
+  }
+}
+
+.animate-float-slow {
+  animation: floatSlow 4s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-float-slow {
+    animation: none;
+  }
+}

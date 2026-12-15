@@ -1,0 +1,6 @@
+{
+  "name": "Siamese Muse: ประกวดชุดไทยอนิเมะ",
+  "description": "เกมแต่งตัวประกวดชุดไทยสไตล์อนิเมะญี่ปุ่น 9:16 สร้างสรรค์ชุดไทยให้ตรงตามงาน โทนสี และคาร์แรคเตอร์",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
